@@ -5,17 +5,17 @@ print("1.Adiition")
 print("2.Subtraction")
 print("3.Multiplication")
 print("4.Division")
-choice=int(input("Enter your choice (3/4/5/6):"))
+choice=int(input("Enter your choice (1/2/3/4):"))
 if choice == 1:
   result = x+y
   print("Result =",result)
 
 elif choice == 2:
-  result = x-y:
+  result = x-y
   print("Result =",result)
 
 elif choice == 3:
-  result = x*y:
+  result = x*y
   print("Result =",result)
 
 elif choice == 4:
